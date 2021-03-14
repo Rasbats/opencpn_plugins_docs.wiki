@@ -32,3 +32,5 @@ This was used to change paths to allow the adoc files to link with images.
 Used for conversion of html to adoc.
 
 [https://pandoc.org/MANUAL.html](https://pandoc.org/MANUAL.html)
+
+[https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac](https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac)

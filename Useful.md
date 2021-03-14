@@ -20,3 +20,5 @@ Replace text using sed:
  `$ find ./ -type f -print -exec sed -i 's/..\/..\/..\/manual/manual/gi' {} \;`
 
 This was used to change paths to allow the adoc files to link with images.
+
+[https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command](https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command)

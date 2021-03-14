@@ -14,6 +14,14 @@ The workflow used for Fedora documentation has been used as a template for this 
 
 [https://pagure.io/fedora-docs/docs-fp-o/tree/master](https://pagure.io/fedora-docs/docs-fp-o/tree/master)
 
+There are many good links here for using asciidoc and antora.
+
 # Workflow #
 
 Follow this link [[to get an overview of the process | Workflow]].
+
+### Disclaimer ###
+
+This is very much a work in progress. I am learning as I go along. There are probably (definitely) better ways to carry out many of the tasks but... 
+
+By staying close to the Fedora workflow it may be easier to progress the process.

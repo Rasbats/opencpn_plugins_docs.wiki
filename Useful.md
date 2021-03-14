@@ -1,5 +1,3 @@
-## Useful ##
-
 Windows.centric.
 
 # Git Bash #

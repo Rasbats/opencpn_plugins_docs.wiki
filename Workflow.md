@@ -36,3 +36,9 @@ This pulls in the actual content for the website.
     url: https://github.com/Rasbats/opencpn_plugins_docs/raw/main/ui-bundle.zip
 
 This provides the 'look and feel' for the website.
+
+## Clone and Edit ##
+
+If the 'opencpn_plugins' repo is cloned it can be edited and a pull request made. If accepted this will update the manual when it is re-built.
+
+If you have forked 'opencpn_plugins' to work with your own fork of 'opencpn_plugins_docs' you are able to edit 'opencpn_plugins' online, git pull and then build the updated manual.

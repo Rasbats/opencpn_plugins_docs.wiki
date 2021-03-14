@@ -11,7 +11,7 @@ This windows app was used to build the website pages.
 `PS C:\Users\Mike\Documents\GitHub\opencpn_plugins_docs> antora site.yml --stacktrace`
 
 
-# Examples #
+# Examples: #
 
 # Replace text using sed:
 

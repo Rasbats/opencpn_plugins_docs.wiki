@@ -15,10 +15,20 @@ This windows app was used to build the website pages.
 
 # Examples #
 
-Replace text using sed:
+# Replace text using sed:
 
  `$ find ./ -type f -print -exec sed -i 's/..\/..\/..\/manual/manual/gi' {} \;`
 
 This was used to change paths to allow the adoc files to link with images.
 
 [https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command](https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command)
+
+# Deleting files recursively
+
+[https://askubuntu.com/questions/377438/how-can-i-recursively-delete-all-files-of-a-specific-extension-in-the-current-di](https://askubuntu.com/questions/377438/how-can-i-recursively-delete-all-files-of-a-specific-extension-in-the-current-di)
+
+# Pandoc
+
+Used for conversion of html to adoc.
+
+[https://pandoc.org/MANUAL.html](https://pandoc.org/MANUAL.html)

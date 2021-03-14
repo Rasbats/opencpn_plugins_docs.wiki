@@ -41,4 +41,4 @@ This provides the 'look and feel' for the website.
 
 If the 'opencpn_plugins' repo is forked it can be edited and a pull request made. If accepted this will update the manual when it is re-built at my end.
 
-If you have cloned 'opencpn_plugins' to work with your own clone of 'opencpn_plugins_docs' you are able to edit your 'opencpn_plugins' online, git pull and then build the updated manual on the fork.
+If you have cloned 'opencpn_plugins' to work with your own clone of 'opencpn_plugins_docs' you are able to edit your 'opencpn_plugins' online, git pull and then build the updated manual on the clone.

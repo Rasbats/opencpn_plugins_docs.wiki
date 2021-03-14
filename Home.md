@@ -16,4 +16,4 @@ The workflow used for Fedora documentation has been used as a template for this 
 
 # Workflow #
 
-Follow this link [[to get an overview of the process | workflow]].
+Follow this link [[to get an overview of the process | Workflow]].

@@ -46,3 +46,5 @@ If you have cloned 'opencpn_plugins' to work with your own clone of 'opencpn_plu
 ## opencpn_plugins_docs
 
 This is the repo that, when cloned, does the job of building the website.
+
+ [[Tools used are found here | Useful]].

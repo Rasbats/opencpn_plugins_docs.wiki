@@ -6,6 +6,13 @@ Windows.centric.
 
 git bash was used to edit the files obtained by the siteexport from the OpenCPN dokuwiki.
 
+# Powershell #
+
+This windows app was used to build the website pages.
+
+`PS C:\Users\Mike\Documents\GitHub\opencpn_plugins_docs> antora site.yml --stacktrace`
+
+
 # Examples #
 
 Replace text using sed:

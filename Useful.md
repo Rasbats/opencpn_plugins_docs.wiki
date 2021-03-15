@@ -37,6 +37,7 @@ Used for conversion of html to adoc.
 [https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac](https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac)
 
 Convert html to dokuwik text:
+
 One file:
 
 `$ pandoc -s -r html https://www.dokuwiki.org/tips:htmltowiki -t dokuwiki > tips

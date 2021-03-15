@@ -35,3 +35,8 @@ Used for conversion of html to adoc.
 `{0%.md}.html)"' {} \;`
 
 [https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac](https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac)
+
+Convert html to dokuwik text:
+
+`$ find ./ -iname "*.html" -type f -exec sh -c 'pandoc "${0}" -o "./$(basename $`
+`{0%.md}.html)"' {} \;`

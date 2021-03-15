@@ -38,5 +38,5 @@ Used for conversion of html to adoc.
 
 Convert html to dokuwik text:
 
-`$ find ./ -iname "*.html" -type f -exec sh -c 'pandoc "${0}" -o "./$(basename $`
-`{0%.md}.html)"' {} \;`
+`$ pandoc -s -r html https://www.dokuwiki.org/tips:htmltowiki -t dokuwiki > tips
+.txt`

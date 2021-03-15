@@ -25,7 +25,7 @@ This was used to change paths to allow the adoc files to link with images.
 
 [https://askubuntu.com/questions/377438/how-can-i-recursively-delete-all-files-of-a-specific-extension-in-the-current-di](https://askubuntu.com/questions/377438/how-can-i-recursively-delete-all-files-of-a-specific-extension-in-the-current-di)
 
-## Pandoc
+# Pandoc
 
 Used for conversion of html to adoc.
 
@@ -36,7 +36,7 @@ Used for conversion of html to adoc.
 
 [https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac](https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac)
 
-# Convert html to dokuwiki text:
+### Convert html to dokuwiki text:
 
 One file:
 
@@ -48,7 +48,7 @@ Many files:
 `$ find ./ -iname "*.html" -type f -exec sh -c 'pandoc -t dokuwiki "${0}" -o  ".`
 `/$(basename ${0%.html}.txt)"' {} \;`
 
-# Convert GitHub markdown to asciidoc:
+### Convert GitHub markdown to asciidoc:
 
 `$ find ./ -iname "*.md" -type f -exec sh -c 'pandoc -t asciidoc  "${0}" -o  "./`
 `$(basename ${0%.md}.adoc)"' {} \;`
